@@ -98,7 +98,6 @@ I'm an **AWS Cloud Engineer** at **K21 Technologies** with 2+ years across cloud
 ### 📊 GitHub Stats
 
 <p align="center">
-  <img src="./profile/stats.svg" height="165" alt="GitHub contribution statistics for Saurabh2600" />
   <img src="./profile/top-langs.svg" height="165" alt="Most-used programming languages for Saurabh2600" />
 </p>
 <p align="center">
