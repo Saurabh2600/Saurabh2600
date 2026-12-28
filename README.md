@@ -1,8 +1,9 @@
-<h1 align="center">Hi 👋, I'm Saurabh Yadav</h1>
-<h3 align="center">AWS Cloud Engineer | Cloud Operations | Generative AI</h3>
+<h1 align="center">Saurabh Yadav</h1>
+
+<p align="center"><strong>AWS Cloud Engineer | Cloud Operations | Generative AI</strong></p>
 
 <p align="center">
-  <a href="https://mrsaurabhyadav.online/"><img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=18&pause=1200&color=FF9900&center=true&vCenter=true&width=620&lines=Building+secure%2C+scalable%2C+reliable+cloud+infrastructure;Cloud+Operations+and+Troubleshooting;Generative+AI+%7C+Agentic+AI+%7C+Automation" alt="Typing headline: secure, scalable, reliable cloud infrastructure; cloud operations; Generative and Agentic AI" /></a>
+  <a href="https://mrsaurabhyadav.online/"><img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=20&pause=1200&color=FF9900&center=true&vCenter=true&width=620&lines=AWS+Cloud+Engineer;Cloud+Operations+and+Troubleshooting;Generative+AI+%7C+Agentic+AI+%7C+Automation" alt="Typing headline: AWS Cloud Engineer, Cloud Operations and Troubleshooting, Generative AI, Agentic AI, Automation" /></a>
 </p>
 
 <p align="center">
@@ -103,8 +104,8 @@ My path into cloud computing started with the **AWS RESTART Training Program**, 
 ### 📊 GitHub Stats
 
 <p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=Saurabh2600&show_icons=true&hide_border=true&theme=tokyonight" height="165" alt="GitHub contribution statistics for Saurabh2600" />
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Saurabh2600&layout=compact&hide_border=true&theme=tokyonight" height="165" alt="Most-used programming languages for Saurabh2600" />
+  <img src="./profile/stats.svg" height="165" alt="GitHub contribution statistics for Saurabh2600" />
+  <img src="./profile/top-langs.svg" height="165" alt="Most-used programming languages for Saurabh2600" />
 </p>
 <p align="center">
   <img src="https://streak-stats.demolab.com?user=Saurabh2600&hide_border=true&theme=tokyonight" height="165" alt="GitHub contribution streak for Saurabh2600" />
@@ -114,11 +115,15 @@ My path into cloud computing started with the **AWS RESTART Training Program**, 
 
 ### 📜 Certifications
 
-- **AWS Certified Cloud Practitioner**, Amazon Web Services
-- **AWS Cloud Practitioner Essentials**, Amazon Web Services
-- **CNSS Certified Network Security Specialist**, ICSI (International CyberSecurity Institute)
+| Certification | Issuer | Validates |
+| --- | --- | --- |
+| **AWS Certified Cloud Practitioner** | Amazon Web Services (AWS) | Foundational knowledge of AWS Cloud concepts, security, core services, billing, and architectural best practices |
+| **Azure Administrator Associate: AZ-104** | Microsoft Azure | Implementing, managing, and monitoring identity, governance, storage, compute, and virtual networks in Microsoft Azure |
+| **CNSS Certified Network Security Specialist** | ICSI (International CyberSecurity Institute) | Network security defense, vulnerability mitigation, perimeter security, and threat analysis |
 
-**Currently learning:** Azure administration, cloud security and FinOps, and Generative AI on AWS (Bedrock, SageMaker, RAG, agentic systems with MCP)
+<!-- TODO: add a "Verify" column with your credential URLs (Credly / Microsoft Learn / ICSI) -->
+
+**Currently learning:** cloud security and FinOps, and Generative AI on AWS (Bedrock, SageMaker, RAG, agentic systems with MCP)
 
 ---
 
